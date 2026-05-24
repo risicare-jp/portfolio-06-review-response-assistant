@@ -1,0 +1,38 @@
+[
+  {
+    "review_id": "demo-001",
+    "platform": "Google",
+    "location": "Vancouver Downtown",
+    "customer_name": "Sarah K.",
+    "star_rating": 5,
+    "review_text": "Best omakase I've had in Vancouver. Chef Hiro's kohada was incredible, and the warm tea pairing made the meal feel special. The team made our anniversary unforgettable.",
+    "review_language_hint": "en"
+  },
+  {
+    "review_id": "demo-002",
+    "platform": "Google",
+    "location": "Burnaby Metrotown",
+    "customer_name": "Michael T.",
+    "star_rating": 4,
+    "review_text": "Service was friendly and the chirashi bowl was generous. However, the wait was longer than expected even with a reservation, and the lighting at our table was a bit harsh. Would come back but hoping for better seating next time.",
+    "review_language_hint": "en"
+  },
+  {
+    "review_id": "demo-003",
+    "platform": "Google",
+    "location": "Richmond Aberdeen",
+    "customer_name": "陳美玲",
+    "star_rating": 3,
+    "review_text": "环境不错，但寿司饭偏温，海胆也没有想象中新鲜。服务员态度很好，但忙不过来。希望厨房可以再注意一下温度控制。",
+    "review_language_hint": "zh"
+  },
+  {
+    "review_id": "demo-004",
+    "platform": "Google",
+    "location": "Vancouver Downtown",
+    "customer_name": "田中健司",
+    "star_rating": 1,
+    "review_text": "妻がピーナッツアレルギーで、サーバーに確認した上でうな丼を注文しました。提供後すぐに口の中が腫れ始め、エピペンを使う事態になりました。アレルゲンマトリクスにピーナッツ油の表記がなかったのは大きな問題です。安全管理を即座に見直してほしい。",
+    "review_language_hint": "ja"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "fields": {
+    "processed_at": "{{ $now.toISO() }}",
+    "model": "claude-sonnet-4-6",
+    "detected_language": "{{ $json.detected_language }}",
+    "sentiment": "{{ $json.sentiment }}",
+    "topic_tags": {{ JSON.stringify($json.topic_tags) }},
+    "draft_response": {{ JSON.stringify($json.draft_response) }},
+    "internal_note_ja": {{ JSON.stringify($json.internal_note) }},
+    "workflow_mode": "{{ $json.workflow_mode }}",
+    "next_step": "{{ $json.next_step }}"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "platform": "{{ $json.platform }}",
+    "location": "{{ $json.location }}",
+    "customer_name": "{{ $json.customer_name }}",
+    "star_rating": {{ $json.star_rating }},
+    "review_text": {{ JSON.stringify($json.review_text) }},
+    "status": "{{ $json.airtable_status }}"
+  }
+}
